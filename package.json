@@ -1,0 +1,43 @@
+{
+  "name": "claude-skill-sync",
+  "version": "1.0.0",
+  "description": "Cross-platform CLI for syncing Claude Code skills from multiple source directories",
+  "type": "module",
+  "bin": {
+    "claude-skill-sync": "./dist/bin/claude-skill-sync.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "postinstall": "node ./dist/src/postinstall.js",
+    "preuninstall": "node ./dist/src/preuninstall.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "skill/"
+  ],
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.4.1",
+    "commander": "^13.0.0",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "sync",
+    "cli"
+  ],
+  "license": "MIT"
+}
